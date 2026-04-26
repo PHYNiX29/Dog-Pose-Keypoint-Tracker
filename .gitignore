@@ -1,14 +1,19 @@
 # Model Weights
-*.pt
 *.onnx
 
-# Datasets and Checkpoints
-datasets/
-runs/
+# Allow specifically the trained model and the Colab model
+!best (1).pt
+!runs/pose/train/weights/best.pt
+
+# Ignore ALL predict runs
+runs/pose/predict*/
+
+# EXCEPT predict-4
+!runs/pose/predict-4/
+!runs/pose/predict-4/*
 
 # Video Files
 *.mp4
-*.avi
 *.mov
 
 # Python Cache

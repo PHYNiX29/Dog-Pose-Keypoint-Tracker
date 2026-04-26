@@ -34,3 +34,10 @@ Run the inference script from your terminal:
 python inference.py your_video_file.mp4
 ```
 *If you are running this inside our Docker container and want to see the live pop-up, ensure VcXsrv is running with "Disable access control" checked, and pass `-e DISPLAY=host.docker.internal:0`.*
+
+## Demo Output
+
+You can view the processed inference result showing the tracked pose keypoints directly below:
+
+[![Inference Result](https://img.shields.io/badge/View-Demo_Video-blue)](runs/pose/predict-4/test.avi)
+*(Note: Video is in AVI format as outputted by OpenCV. Download to play if your browser does not support native playback).*
